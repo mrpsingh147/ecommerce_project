@@ -98,8 +98,8 @@ LOGIN_REDIRECT_URL = "home"
 LOGOUT_REDIRECT_URL = "home"
 
 # ⚡ Razorpay (Keys from environment variables for security)
-RAZORPAY_KEY_ID = os.getenv("RAZORPAY_KEY_ID", "rzp_test_sJ29I3ZehiQfoh")
-RAZORPAY_KEY_SECRET = os.getenv("RAZORPAY_KEY_SECRET", "GdH86rsTHGFUAJ8iU8all5K8")
+RAZORPAY_KEY_ID = os.getenv("RAZORPAY_KEY_ID", "rzp_test_SfLxSSmJDWZTmV")
+RAZORPAY_KEY_SECRET = os.getenv("RAZORPAY_KEY_SECRET", "oa9zxeY4O2cDCjT9ZvLQGaRP")
 
 
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
